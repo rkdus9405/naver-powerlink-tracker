@@ -58310,3 +58310,15 @@ Call log:
 2026-12-03 00:03,모바일,월세카드결제,0,단비페이,미노출,,
 2026-12-03 00:03,모바일,월세카드결제,0,자리페이/자리톡,미노출,,
 2026-12-03 00:03,모바일,월세카드결제,0,사장님페이,미노출,,
+2026-12-03 00:07,PC,월세카드결제,0,,"수집실패: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://search.naver.com/search.naver?ie=UTF-8&sm=whl_hty&query=%EC%9B%94%EC%84%B8%EC%B9%B4%EB%93%9C%EA%B2%B0%EC%A0%9C"", waiting until ""networkidle""
+",,
+2026-12-03 00:07,모바일,월세카드결제,1,집업페이,"임대인 동의 불필요 집업페이 월세 카드결제 카드 여러개로 나눠서 내기 카드 전월실적 인정, 연말정산 월세 환급, 무이자 할부 제공 첫 결제 회원 대상 시크릿 이벤트 진행 중 이벤트 KT멤버십 전 등급 할인 월세카드결제 N페이결제 월세환급 당일주말송금",https://ssl.pstatic.net/adimg3.search/imp/nx/power/m/251001/img/icon_favicon.png,"집업페이 zipup.co.kr/ 임대인 동의 불필요 집업페이 월세 카드결제 카드 여러개로 나눠서 내기 카드 전월실적 인정, 연말정산 월세 환급, 무이자 할부 제공 첫 결제 회원 대상 시크릿 이벤트 진행 중 이벤트 KT멤버십 전 등급 할인 월세카드결제 N페이결제 월세환급 당일주말송금"
+2026-12-03 00:07,모바일,월세카드결제,2,랜선페이,"랜선페이 계좌이체가 필요한 순간 즉시 월세,관리비,보증금,인건비 같은 필요한 모든 현금을 카드결제 하나로 해결해보세요! 이벤트 최대 12개월 할부 가능! 이용방법 필요서류 자주묻는질문",https://searchad-phinf.pstatic.net/MjAyNjEyMDFfMzMg/MDAxNzk2MDg5NTkwNTU1.R5K7VwIS6_DfE_PUzuHvKdxq7H82bqYvjXGjB6ij8bcg.SvXDqccgUn8xUSaFge3tb5jl1fyV9PeheBb7C4GTXC0g.PNG/4569307-cb83ab2d-36b6-4254-8053-158d3cfed876.png?type=f214_214,"랜선페이 lan-pay.co.kr 랜선페이 계좌이체가 필요한 순간 즉시 월세,관리비,보증금,인건비 같은 필요한 모든 현금을 카드결제 하나로 해결해보세요! 이벤트 최대 12개월 할부 가능! 이용방법 필요서류 자주묻는질문"
+2026-12-03 00:07,모바일,월세카드결제,3,봄날페이,"월세카드결제는 봄날페이! 상대방 동의없이, 간편신청! 최저수수료! 분할납부까지! 월세,관리비,보증금 등 안전하고 빠른송금, 봄날페이로 편하게 카드로 결제 하세요! 이용후기 서비스소개 바로시작하기 당일빠른송금 최저수수료 무이자할부",https://searchad-phinf.pstatic.net/MjAyNjA3MDFfMjQy/MDAxNzgyODkyNDEwODM4.SkrR1AlmG4S0Ld7dfqaXHj_jqDAv824mV_Q2r8GiM4gg.SEk4h5QAWJDGecBcZl3_DggN1ilz4eRo6AYnlKtAMXMg.JPEG/4401799-08a4165f-361d-4a81-81e7-a231bb007200.jpg?type=f214_214,"봄날페이 bomnalpay.co.kr/ 월세카드결제는 봄날페이! 상대방 동의없이, 간편신청! 최저수수료! 분할납부까지! 월세,관리비,보증금 등 안전하고 빠른송금, 봄날페이로 편하게 카드로 결제 하세요! 이용후기 서비스소개 바로시작하기 당일빠른송금 최저수수료 무이자할부"
+2026-12-03 00:07,모바일,월세카드결제,4,등대페이,"정기적인 납부도 간편하게 건물주보다 나은 세입자 되기 급한 불 끄는 똑똑한 방법 간편한 카드 월세 시대, 더이상 계좌 이체는 NO! 일상 속 다양한 납부 서비스, 등대페이 하나면 OK",https://ssl.pstatic.net/adimg3.search/imp/nx/power/m/251001/img/icon_favicon.png,"등대페이 ddpay.co.kr 정기적인 납부도 간편하게 건물주보다 나은 세입자 되기 급한 불 끄는 똑똑한 방법 간편한 카드 월세 시대, 더이상 계좌 이체는 NO! 일상 속 다양한 납부 서비스, 등대페이 하나면 OK"
+2026-12-03 00:07,모바일,월세카드결제,5,롯데카드,"매달 생활비 할인은 롯데카드 가스비, 전기료 10% 할인 아파트 관리비 10% 할인 아파트 관리비, 냉난방비 할인부터 생활영역 할인, 무이자 나누기 혜택까지 생활비 할인 렌탈 할인 실적없이할인 공공지원카드",https://searchad-phinf.pstatic.net/MjAyNjExMDNfMjUy/MDAxNzkzNjY4NjM1NjI0.byGRrb8ISq5bLa62RMEoY6ZRe3UHf0ZtKBmqGD651EEg.20KBkISb0-ap_EJKGeUhAKBBT7l3cLOwJ_Huf6KJUfcg.JPEG/405479-fd445fa9-2eff-4447-9bc5-9599054f5f50.jpg?type=f174_174,"롯데카드 m.event.lottecard-ad.co.kr/top3living_benefit.html 매달 생활비 할인은 롯데카드 가스비, 전기료 10% 할인 아파트 관리비 10% 할인 아파트 관리비, 냉난방비 할인부터 생활영역 할인, 무이자 나누기 혜택까지 생활비 할인 렌탈 할인 실적없이할인 공공지원카드"
+2026-12-03 00:07,모바일,월세카드결제,0,단비페이,미노출,,
+2026-12-03 00:07,모바일,월세카드결제,0,자리페이/자리톡,미노출,,
+2026-12-03 00:07,모바일,월세카드결제,0,사장님페이,미노출,,

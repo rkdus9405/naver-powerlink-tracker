@@ -66237,3 +66237,8 @@ Call log:
   - navigating to ""https://search.naver.com/search.naver?ie=UTF-8&sm=whl_hty&query=%EC%9B%94%EC%84%B8%EC%B9%B4%EB%93%9C%EA%B2%B0%EC%A0%9C"", waiting until ""networkidle""
 ",,
 2026-12-18 23:07,모바일,월세카드결제,0,,이 시각 파워링크 광고 없음(또는 영역 미검출),,
+2026-12-19 00:03,PC,월세카드결제,0,,"수집실패: TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://search.naver.com/search.naver?ie=UTF-8&sm=whl_hty&query=%EC%9B%94%EC%84%B8%EC%B9%B4%EB%93%9C%EA%B2%B0%EC%A0%9C"", waiting until ""networkidle""
+",,
+2026-12-19 00:03,모바일,월세카드결제,0,,이 시각 파워링크 광고 없음(또는 영역 미검출),,
